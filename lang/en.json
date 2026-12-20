@@ -139,6 +139,19 @@
   "SWFFG.SkillsGroupSkill": "Group Skill",
   "SWFFG.SkillsRank": "Rank",
 
+  "SWFFG.SkillsNameMelee1": "Brawl",
+  "SWFFG.SkillsNameMelee2": "One-Handed Melee",
+  "SWFFG.SkillsNameMelee3": "Two-Handed Melee",
+  "SWFFG.SkillsNameMelee4Dustweave": "Dustweaving",
+  "SWFFG.SkillsNameRanged1": "Ranged (Light)",
+  "SWFFG.SkillsNameRanged2": "Ranged (Medium)",
+  "SWFFG.SkillsNameRanged3": "Ranged (Heavy)",
+  "SWFFG.SkillsNameDust": "Dust",
+  "SWFFG.SkillsNameFirstAid": "First Aid",
+  "SWFFG.SkillsNameKnowledgeCivilization": "Civilization",
+  "SWFFG.SkillsNameKnowledgeHistory": "History",
+  "SWFFG.SkillsNameKnowledgeGrimm": "Grimmology",
+
   "SWFFG.DescriptionXP": "XP",
 
   "_NOTE_obligation_group": "These 2 all say Obligation -- change together.",

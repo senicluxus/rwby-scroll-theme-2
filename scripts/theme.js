@@ -142,3 +142,13 @@ Hooks.once("ready", () => {
   applyBodyTheme(game.settings.get(MODULE_ID, SETTING_KEY));
   watchChatControls();
 });
+
+// Chat cards print the raw skill ID (e.g. "Ranged1"), so swap in the skill's display name.
+Hooks.on("renderChatMessageHTML", (message, html) => {
+  html.querySelectorAll(".item-card .subtitle").forEach((el) => {
+    const id = el.textContent.trim();
+    const label = CONFIG.FFG?.skills?.[id]?.label ?? "SWFFG.SkillsName" + id.replace(/[\W_]+/g, "");
+    const name = game.i18n.localize(label);
+    if (name !== label || CONFIG.FFG?.skills?.[id]) el.textContent = name;
+  });
+});
